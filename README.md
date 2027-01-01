@@ -4,6 +4,8 @@
 
 این صفحه محل انتشار خبرها، تغییرات و نسخه‌های قابل دانلود بازی در مسیر توسعه است. فایل‌های اجرایی، از جمله نسخه‌های Windows و Android، پس از آماده‌شدن در بخش **Releases** همین صفحه قرار می‌گیرند.
 
+▶️ **کانال یوتیوب بازی:** [asy_plays_chess (@hoseyn_dev)](https://www.youtube.com/@hoseyn_dev)
+
 ## امکانات بازی
 
 - **حالت داستانی**
@@ -34,6 +36,8 @@
 **Royal Chess** is a 3D chess game built with **Godot** and designed around a vertical, mobile-friendly presentation. It includes Persian and English interfaces, along with several ways to play, learn, and watch bot matches.
 
 This page is where development news, changes, and downloadable builds will be published. Windows and Android builds will be added to **Releases** when they are ready.
+
+▶️ **YouTube channel:** [asy_plays_chess (@hoseyn_dev)](https://www.youtube.com/@hoseyn_dev)
 
 ## Features
 
